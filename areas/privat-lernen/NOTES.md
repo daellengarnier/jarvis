@@ -1,7 +1,7 @@
 # NOTES: privat-lernen
 
 Welt: Privat  
-Zuletzt aktualisiert: 2026-11-23
+Zuletzt aktualisiert: 2026-12-01
 
 ## Aktueller Stand
 
@@ -15,6 +15,8 @@ Zuletzt aktualisiert: 2026-11-23
 
 - Vietnamesisch: Ziel B1 bis Mitte 2027 (Alain, 2026-10-18). Kurs: SVFF Complete Vietnamese Course, Level 02, südlicher Dialekt (svff.online). Inhalte Lektion 1 bis 12 als Rohdaten in `vietnamesisch/quellen/`, als Decks in `vietnamesisch/decks/`. Weitere folgen.
 - Lernkarten in der Life-App (app.al-daellen.ch, Seite "Lernen"), gebaut 2026-10-27, live seit 2026-10-27 (Commit 9c31a2b). Wiederholung nach Abständen, 15 neue Lernrichtungen pro Tag, Vokabeln und Sätze in beide Richtungen.
+
+- Chinesisch (Mandarin): 2026-12-01 Lern-App "Hanzi-Pfad" gebaut, im Stil von HelloChinese. Quelle `chinesisch/hanzi-pfad.html`, veröffentlicht als Artifact https://claude.ai/artifact/D93nLUPhejLfQkNBgp3N7X. 8 Themen (Begrüssung, Zahlen, Familie, Essen, Farben, Zeit, Unterwegs, Einkaufen), je 3 Lektionen, rund 85 Wörter, 24 Sätze. Übungen: neues Wort, Bedeutung, Deutsch→Hanzi, Hören, Töne erkennen, Paare, Satzbau. Vorlesen über die Systemstimme (zh-CN), Pinyin mit Tonfarben. Gamification: XP, Tagesziel, Serie, Herzen (alle 15 Min. eins zurück), Stufen, Siegel. Fortschritt nur im Browser (localStorage). Ziel und Stand bei Chinesisch noch offen.
 
 ### Vietnamesisch: Ablauf für neue Lektionen
 
