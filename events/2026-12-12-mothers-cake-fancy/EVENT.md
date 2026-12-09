@@ -1,7 +1,7 @@
 # Mothers Cake & Fancy and the Boys, 2026-12-12
 
 Status: angekündigt  
-Zuletzt aktualisiert: 2026-10-08
+Zuletzt aktualisiert: 2026-12-09
 
 ## Eckdaten
 
@@ -11,8 +11,8 @@ Zuletzt aktualisiert: 2026-10-08
 | Act | Mothers Cake (Psy-Rock, Tirol AT, 4 Personen, Travelparty voraussichtlich 5). Fancy and the Boys (Grunge-Rock, Thun, 3 Personen) |
 | Agentur / Kontakt | Mothers Cake: Kerstin von Sivers, Sixteentimes Music Basel, kerstin@sixteentimes.com, +41 79 291 52 30. Fancy: Sändu (Sandro) Linder, sandromusic89@gmail.com, 079 866 80 05. Co-Host: Tino Bösch, tino.boesch@proton.me |
 | Gage | Fixgage 1700 CHF für beide Bands zusammen (Tino, 11.07.). Aufteilung offen, kein Vertrag |
-| Türöffnung / Beginn / Ende | Essen 20:00, Türe 21:00, Ende 01:30 |
-| Zeiten Acts | Mothers Cake: Get-in 17:00, Soundcheck 17:30, Show 22:45. Fancy: Get-in 18:30, Soundcheck 19:00, Show 21:30 |
+| Türöffnung / Beginn / Ende | Essen 20:00, Türe 21:00, Curfew ca. 00:30 (je nach Stimmung später) |
+| Zeiten Acts | Mothers Cake: Load-in 16:00, Soundcheck 17:00, Show 22:45. Fancy: Load-in 18:00, Soundcheck 19:00, Show 21:30 (Timetable an Kerstin, 09.12.) |
 | Sprache Kommunikation mit Act | Deutsch |
 | Abendverantwortung | Dällen (Orga-App) |
 
@@ -63,6 +63,8 @@ Zuletzt aktualisiert: 2026-10-08
 - 2026-10-08: Im Spinnplan angelegt (Bar 2, Einlass 2, Sicherheit 1, Blöcke à 1.5 h ab 21:00).
 
 - 2026-10-08: Kerstin: Übernachtung ok, FB-Event danke, drei Rechnungen, Technik mit Sebastian, neue Anfrage Magma Ocean 15.05.2027. Antwort von Alain gesendet (Rechnungen ok, Sebastian ok, Magma Ocean schauen wir im Kollektiv an).
+
+- 2026-12-09: Timetable und Info Bettwäsche (vorhanden) an Kerstin als Entwurf in info@, CC Tino und Sandro. Mothers Cake kommen nur zu viert. Magma Ocean 15.05.27 weiter offen (Kerstin hat am 13.10. und 27.10. nachgefragt).
 
 - 2026-07-11: Anfrage über Tino, Gage 1700 CHF für beide.
 - 2026-07-16: Gästezimmer für 3 Personen reserviert, Doors 21:00 vorgeschlagen.
