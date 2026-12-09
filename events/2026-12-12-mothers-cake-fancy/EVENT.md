@@ -12,7 +12,7 @@ Zuletzt aktualisiert: 2026-12-09
 | Agentur / Kontakt | Mothers Cake: Kerstin von Sivers, Sixteentimes Music Basel, kerstin@sixteentimes.com, +41 79 291 52 30. Fancy: Sändu (Sandro) Linder, sandromusic89@gmail.com, 079 866 80 05. Co-Host: Tino Bösch, tino.boesch@proton.me |
 | Gage | Fixgage 1700 CHF für beide Bands zusammen (Tino, 11.07.). Aufteilung offen, kein Vertrag |
 | Türöffnung / Beginn / Ende | Essen 20:00, Türe 21:00, Curfew ca. 00:30 (je nach Stimmung später) |
-| Zeiten Acts | Mothers Cake: Load-in 16:00, Soundcheck 17:00, Show 22:45. Fancy: Load-in 18:00, Soundcheck 19:00, Show 21:30 (Timetable an Kerstin, 09.12.) |
+| Zeiten Acts | Mothers Cake: Load-in 16:00, Soundcheck 17:00, Show 22:45. Fancy: Load-in 18:00, Soundcheck 19:00, Show 21:30 (Timetable an Kerstin, 09.12., in Orga-App nachgeführt) |
 | Sprache Kommunikation mit Act | Deutsch |
 | Abendverantwortung | Dällen (Orga-App) |
 
