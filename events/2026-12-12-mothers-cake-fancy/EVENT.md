@@ -26,7 +26,7 @@ Zuletzt aktualisiert: 2026-12-09
 - Fancy bringt eigene Backline, Bühne min. 5x3m.
 - Mothers Cake Rider: Drum Riser 2x3m falls vorhanden, 8 gleiche Wedges, Schuko pro Musiker, Licht ohne Computer/USB. Hospitality: warmes Essen gemischt, 2 Kisten Lager.
 
-- Essen Acts (Orga-App, 08.10.): 8 Personen. Mothers Cake 5, gemischt vegi und nicht vegi, keine Allergien. Fancy 3, unbekannt, nachfragen.
+- Essen Acts (Orga-App, 08.10.): 7 Personen. Mothers Cake 4, gemischt vegi und nicht vegi, keine Allergien, Hospitality aus dem Rider in der Orga-App unter Essgewohnheiten (10.12.). Fancy 3, unbekannt, nachfragen.
 
 ## Ticketing (spinnerei-ticketing)
 
