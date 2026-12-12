@@ -10,7 +10,7 @@ Zuletzt aktualisiert: 2026-12-09
 | Datum | 2026-12-12 (Sa) |
 | Act | Mothers Cake (Psy-Rock, Tirol AT, 4 Personen, Travelparty voraussichtlich 5). Fancy and the Boys (Grunge-Rock, Thun, 3 Personen) |
 | Agentur / Kontakt | Mothers Cake: Kerstin von Sivers, Sixteentimes Music Basel, kerstin@sixteentimes.com, +41 79 291 52 30. Fancy: Sändu (Sandro) Linder, sandromusic89@gmail.com, 079 866 80 05. Co-Host: Tino Bösch, tino.boesch@proton.me |
-| Gage | Fixgage 1700 CHF für beide Bands zusammen (Tino, 11.07.). Aufteilung offen, kein Vertrag |
+| Gage | Fixgage 1700 CHF für beide Bands zusammen (Tino, 11.07.). Mothers Cake 1300 (Management 1100, Sixteentimes 200), Fancy 400. In der Orga-App als Gagen erfasst (12.12.). Kein Vertrag |
 | Türöffnung / Beginn / Ende | Essen 20:00, Türe 21:00, Curfew ca. 00:30 (je nach Stimmung später) |
 | Zeiten Acts | Mothers Cake: Load-in 15:00, Soundcheck 16:00, Show 22:45. Fancy: Load-in 17:00, Soundcheck 18:00, Show 21:30 (Timetable an Kerstin, 09.12., in Orga-App nachgeführt) |
 | Sprache Kommunikation mit Act | Deutsch |
