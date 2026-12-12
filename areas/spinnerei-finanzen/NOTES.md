@@ -1,7 +1,7 @@
 # NOTES: spinnerei-finanzen
 
 Welt: Spinnerei  
-Zuletzt aktualisiert: 2026-11-26
+Zuletzt aktualisiert: 2026-12-12
 
 ## Aktueller Stand
 
@@ -11,6 +11,12 @@ Zuletzt aktualisiert: 2026-11-26
 - Antrag auf Mietzinsreduktion an die Genossenschaft für Juni bis Oktober 2025 (wegen renovationsbedingter Absagen).
 - Budget-Tracker auf app.felsenau.org.
 - Thema Kulturförderung Stadt/Kanton Bern.
+
+### Arbeitsgilets mit Logo (Stand 2026-12-12)
+
+- Anfrage 30.10. an Fischer & Co AG, Triengen (Marcel Fischer). Offerte 01.12.: Softshell mit Druck, Fleece mit Stick. Offeriert schien nur das kleine Logo vorne, Rückfrage zum Rückenlogo am 03.12. gesendet.
+- Alain (2026-12-12): Fischer zu teuer, sucht auf Alibaba ein Fleecegilet. Zuerst Muster in S, M, L, XL. Annahme Verteilung bei 20 Stück: S 4, M 6, L 6, XL 4 (noch im Team prüfen).
+- Fischer noch absagen, sobald Alibaba-Entscheid steht.
 
 ### Aus den Sitzungsprotokollen 2026
 
