@@ -32,6 +32,7 @@ Arbeitsstand, angefangen 2026-11-26.
 
 - Abrechnungen Jan bis Mai: Drive "Programm 2026" (xlsx je Anlass).
 - Abrechnungen Okt bis Nov: Orga-App, `GET /api/anlaesse/<id>/abrechnung`.
+- Seit 2026-12-12 füllt die Abrechnung den Vorverkauf automatisch aus PETZI (nur wenn noch nichts gezählt, Tickets ohne Preis zum Normaltarif). Bei Abweichung Button "Von Petzi übernehmen". Offen: Kitchen 07.11. Abrechnung 18×20 und 8×25, PETZI 18×15 und 8×20 (130 CHF Differenz, Tarif in der App 20/25). Klären, was stimmt.
 - Belege: Drive `4 Finanzen/ Admin/2026/`.
 
 ## Bargeld je Anlass (Gewinn Kasse = Endstock minus Anfangsstock)
