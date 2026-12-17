@@ -33,6 +33,7 @@ Zuletzt aktualisiert: 2026-12-17
 ## Offene Punkte
 
 - [x] Via-1-App: app.felsenau.org in der Cloud-Umgebung freigegeben (2026-12-17, erreichbar). Repo `daellengarnier/via1-app` mit Push-Recht. Push auf main baut per GitHub Actions ein Image und deployt per SSH live auf viapp, darum vorher ⚠️ und Ja. Geteilt mit Yves (yvesgarnier, Infrastruktur). Kein Jarvis-Login in der App (NextAuth Credentials), Daten in der App also noch nicht lesbar.
+- [ ] Via-1-App Redesign (Start 2026-12-17): Branch `redesign` in `daellengarnier/via1-app`, Schritt 1 gepusht (neuer Start "Haus bei Nacht", Waschküche mit Bullaugen + Tumbler, Widgets frei anordnen, "Alles" statt Hamburger, Pinnwand als eigene Seite). Mockup: https://claude.ai/artifact/RAD983E1NfzYw3UXDGX9qw. Offen: Feedback Alain, echte Tumbler-Programme, Unterseiten im neuen Look, Merge auf main nur nach ⚠️ und Ja, Yves informieren. Test lokal: Postgres im Container, Login alain@via1.ch mit lokalem Testpasswort (nur Testdaten).
 - [x] Netzzugang zu spinnerei.al-daellen.ch und kulturspinnerei.ch in der Cloud-Umgebung freigegeben (2026-10-06, getestet).
 - [x] Jarvis-Account in der Orga-App: Zugangsdaten als Umgebungsvariablen `SPINNEREI_APP_EMAIL` und `SPINNEREI_APP_PASSWORD`, Login über die API (siehe CLAUDE.md). Normaler Benutzer, kein Admin. Von einer Session am 2026-10-06 bereits genutzt.
 - [x] Push-Zugriff: Jarvis kann auf `daellengarnier/spinnerei`, `spinnplan` und `spinnplan-v2` pushen (geprüft 2026-10-08).
