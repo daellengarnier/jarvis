@@ -1,7 +1,7 @@
 # NOTES: privat-projekte
 
 Welt: Privat  
-Zuletzt aktualisiert: 2026-10-18
+Zuletzt aktualisiert: 2026-12-17
 
 ## Aktueller Stand
 
@@ -32,6 +32,7 @@ Zuletzt aktualisiert: 2026-10-18
 
 ## Offene Punkte
 
+- [x] Via-1-App: app.felsenau.org in der Cloud-Umgebung freigegeben (2026-12-17, erreichbar). Repo `daellengarnier/via1-app` mit Push-Recht. Push auf main baut per GitHub Actions ein Image und deployt per SSH live auf viapp, darum vorher ⚠️ und Ja. Geteilt mit Yves (yvesgarnier, Infrastruktur). Kein Jarvis-Login in der App (NextAuth Credentials), Daten in der App also noch nicht lesbar.
 - [x] Netzzugang zu spinnerei.al-daellen.ch und kulturspinnerei.ch in der Cloud-Umgebung freigegeben (2026-10-06, getestet).
 - [x] Jarvis-Account in der Orga-App: Zugangsdaten als Umgebungsvariablen `SPINNEREI_APP_EMAIL` und `SPINNEREI_APP_PASSWORD`, Login über die API (siehe CLAUDE.md). Normaler Benutzer, kein Admin. Von einer Session am 2026-10-06 bereits genutzt.
 - [x] Push-Zugriff: Jarvis kann auf `daellengarnier/spinnerei`, `spinnplan` und `spinnplan-v2` pushen (geprüft 2026-10-08).
