@@ -73,6 +73,7 @@ Arbeitsstand, Quellen und Bargeld je Anlass: `buchhaltung-2026.md`. Gewinnübert
   - 2026-10-21: Entwurf an Angela Tanner, Lotteriefonds: nimmt ihr Gesuche für Tontechnik (ca. 44'000 CHF Material), Termine, zweites Gesuch nach 2021 möglich, parallel futurculture für Licht zulässig?
 - Idee (2026-10-21): Technikprojekt 72'844 CHF aufteilen. Licht über futurculture, Ton über Lotteriefonds, Einbauten mit Genossenschaft Via Felsenau.
 - [ ] Nächste Förderrunde planen (siehe Recherche 2026-10-21).
+- [ ] Felsenau Umsatzrückvergütung 2026: IBAN am 2026-12-18 an spack@felsenau.ch bestätigt (Brief vom 7.12.2026, Frist 11.1.2027). Zahlungseingang auf BEKB abwarten. 2025 auch schon gemeldet (Mail 14.02.2026).
 
 ## Nächster Schritt
 
