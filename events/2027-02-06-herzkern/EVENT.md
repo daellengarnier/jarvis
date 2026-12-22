@@ -44,7 +44,7 @@ Zuletzt aktualisiert: 2026-12-22
 - [ ] Gagen, Reisekosten und wer sie zahlt
 - [ ] Anreise, Übernachtung, Essen: Personen pro Act und Essgewohnheiten bei Pablo nachfragen. Bekannt: bols/slob 3 Personen (Znacht und Zmorge gewünscht), 7777 2 Personen (Stage Plot)
 - [ ] Zeitplan schärfen: Zwischen 21:00 und 00:00 keine Umbauzeit, 7777 braucht mind. 10 min Linecheck. bols/slob spielt laut Rider 40 min, hat aber 60 min: Diese 20 min wären der Umbaupuffer.
-- [ ] Ende 02:30 ist später als bei den letzten Konzerten (01:30): Bewilligung und Info ans Haus Felsenau prüfen
+- [ ] Ende 02:30 ist später als bei den letzten Konzerten (01:30): Bewilligung und Info ans Haus Felsenau prüfen. Laut Projektbeschrieb 2021: A-Bewilligung und sechs Überzeitanlässe bis 03:30 pro Jahr, ob das heute noch gilt, ist ungeprüft.
 
 ## Ticketing (spinnerei-ticketing)
 
@@ -63,7 +63,7 @@ Zuletzt aktualisiert: 2026-12-22
 
 ## Technik (spinnerei-technik)
 
-Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/d/14Crqr1CXFwowejMvxYXd3r6y54GqnNyKMeS41SSxV-E/edit). Der ist alt, mit Yves prüfen.
+Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/d/14Crqr1CXFwowejMvxYXd3r6y54GqnNyKMeS41SSxV-E/edit). Der ist alt. Fassung 2027 als Entwurf mit gelb markierten Lücken: https://docs.google.com/document/d/1H-h-7zgYfygLbGbZ2PG31SFdUJMSTlrgAyvLwluJTP4/edit. Mail an Yves liegt als Entwurf in info@ (Rückmeldung bis 15.01.2027), noch nicht gesendet.
 
 | Act | Verlangt | Bei uns |
 |---|---|---|
@@ -108,3 +108,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 ## Verlauf
 
 - 2026-12-22: Nachrichten von Pablo und Riders (ZIP) von Alain erhalten. Ordner, Orga-App, Spinnplan, Kalender und Drive angelegt.
+- 2026-12-22: Technical Rider 2027 als Entwurf angelegt, Mailentwurf an Yves erstellt.
