@@ -5,6 +5,7 @@ Quelle: Kalender info@, events/, NOTES, Gmail-Label "Interessant" und Agentur-An
 
 ## Fix
 
+- Sa 06.02. Herzkern (18:00 bis 02:30)
 - Sa 13.02. Nemoralis (Psytrance, Fasnacht)
 - Sa 20.03. Rauschen Dayrave
 

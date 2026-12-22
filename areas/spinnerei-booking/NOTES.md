@@ -1,7 +1,7 @@
 # NOTES: spinnerei-booking
 
 Welt: Spinnerei  
-Zuletzt aktualisiert: 2026-11-28
+Zuletzt aktualisiert: 2026-12-22
 
 ## Aktueller Stand
 
@@ -17,7 +17,7 @@ Zuletzt aktualisiert: 2026-11-28
 - Spinnerei-Drive: https://drive.google.com/drive/folders/1xUiDgvmk9h0LcOyYhUcn4cMkyYph6Qcf
 - Programm 2026: https://drive.google.com/drive/folders/1jeM_t0k6V563GmyZ-410cKu_RJqbDLkn (ein Ordner pro Anlass, Name `MMTT_Act`)
 - Programmübersicht 2025/2026 (xlsx): https://drive.google.com/file/d/1-TNDVzEk_yimbNBG74Ak5ICy2MMXzHv_/view, zuletzt bearbeitet 2026-01-20, reicht nur bis 2026-05-23.
-- Programm 2027: Ordner vorhanden, leer.
+- Programm 2027: https://drive.google.com/drive/folders/1K_Upew1XmRZzM_eSd6rN5QHeH0auLNCY (Herzkern, Nemoralis, Rauschen, Allah-Las-Entwurf).
 
 ### Kommende Anlässe 2026 (Ordner in `events/`, angelegt 2026-10-06)
 
@@ -31,7 +31,7 @@ Lose Anfragen und Ideen. Sobald ein Termin bestätigt oder eine ernsthafte Optio
 - Sturzflug (Drum & Bass): Anfrage. Herbst 2026 ist voll, eher Winter/Frühling oder Herbst 2027 (Protokoll 06.05. und 28.09.). Sitzung 27.11.: Sturzflug wäre im Frühling interessiert, evtl. März. Dällen überlegt sich ein Datum.
 - the sentis (Album Release Party, aus dem Quartier, via Nina, https://mx3.ch/p/12060J): live schwächer als Demo, evtl. als Vorband, keine Prio (Sitzung 27.11.).
 - Fulu Theater: Proben im Club 6. bis 15.05.2027. Evtl. Bezahlung je nach Crowdfunding, sonst Deal wie beim Hausfest, evtl. Gratiseintritte (Sitzung 27.11.).
-- Saison Frühling 2027 laut Sitzung 27.11.: 06.02. Herzkern, 13.02. Nemoralis, 20.03. Rauschen, 10. bis 25.04. Frühlingsferien, 11.06. Super Jet Kinoko, evtl. Juni Acid Rooster, evtl. Juli Mystery Lights.
+- Saison Frühling 2027 laut Sitzung 27.11.: 06.02. Herzkern (Ordner in `events/`, 2026-12-22), 13.02. Nemoralis, 20.03. Rauschen, 10. bis 25.04. Frühlingsferien, 11.06. Super Jet Kinoko, evtl. Juni Acid Rooster, evtl. Juli Mystery Lights.
 - Drum & Bass Kollektiv (über Alvi): externer Anlass, Deal 1500 CHF Miete, "Herbst 2026" (Protokolle Jan. bis April). Nicht im Herbstprogramm. Ob identisch mit Sturzflug: unklar.
 - Dani Grüter (dagrueter@gmail.com, 079 551 18 97): private Geburtstagsfeier, ca. 150 Personen. Silvester 2026 von Yves abgesagt (18.08.2026), Dani wünscht nun ein Märzwochenende 2027 und eine fixe Zusage, fragt seit April 2025 immer wieder nach. Antwort-Entwurf 2026-11-17 (Thread 1a15b35256751a11, cc Yves): Entschuldigung, Sa 06.03. oder Sa 13.03.2027 zur Wahl (laut Kalender info@ und programm-2027-h1 frei), Telefonat für Rahmenbedingungen, keine Miete genannt. Senden nach Ja.
 - Blip, Blap, Blop (über Alvi): Kinderevent zu den 5 Elementen, ab 3 Jahren. Datum im Herbst gesucht (Feb. 2026). Stand unbekannt.

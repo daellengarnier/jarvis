@@ -1,7 +1,7 @@
 # NOTES: spinnerei-ticketing
 
 Welt: Spinnerei  
-Zuletzt aktualisiert: 2026-10-21
+Zuletzt aktualisiert: 2026-12-22
 
 ## Aktueller Stand
 
@@ -18,7 +18,7 @@ Zuletzt aktualisiert: 2026-10-21
 
 ## Offene Punkte
 
-- [ ] PETZI-Entwürfe Nemoralis 13.02.2027 und Rauschen Dayrave 20.03.2027 (Daten in den EVENT.md).
+- [ ] PETZI-Entwürfe Herzkern 06.02.2027 (Preis offen), Nemoralis 13.02.2027 und Rauschen Dayrave 20.03.2027 (Daten in den EVENT.md).
 
 - [ ] Ergebnis der Vertragsprüfung (Konditionen, Auffälligkeiten) ist im Repo noch nicht erfasst.
 
