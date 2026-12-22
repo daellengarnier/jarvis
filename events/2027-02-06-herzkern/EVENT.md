@@ -48,7 +48,7 @@ Zuletzt aktualisiert: 2026-12-22
 
 ## Ticketing (spinnerei-ticketing)
 
-- [ ] Preis festlegen. Wunsch Herzkern: möglichst billig, Idee 10 CHF, kein Gewinn, aber auch kein Minus für die Spinnerei.
+- [ ] Preis festlegen. Wunsch Herzkern: möglichst billig, Idee 10 CHF, kein Gewinn, aber auch kein Minus für die Spinnerei. Haltung Alain (2026-12-22): Die Spinnerei soll Gewinn machen, er deckt laufende Kosten und Neuinvestitionen. Vorschlag an Pablo (Entwurf): Staffelung 10/15/20 CHF wie 2025.
 - Rechnung mit den Zahlen von 2025: Bei 96 Eintritten à 10 CHF wären es noch rund 358 CHF Plus gewesen (statt 703), der Startstutz trägt es. Für 2027 nicht übertragbar, solange Startstutz-Betrag, Gagen, Reisen und Lichtmiete offen sind.
 - [ ] Event in PETZI als Entwurf angelegt (Alain, von Hand). Für den Entwurf: Herzkern, Sa 06.02.2027, Türöffnung 18:00, Ende 02:30, Kulturspinnerei Bern. Preis offen.
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
@@ -95,7 +95,7 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 ## Finanzen (spinnerei-finanzen)
 
 - [ ] Startstutz-Betrag 2027 bestätigen (2025: 1500 CHF). Laut Pablo deckt er vermutlich die meisten Fixkosten.
-- [ ] Budget mit Herzkern: Gagen, Reisen, Lichtmiete
+- [ ] Budget mit Herzkern: Gagen, Reisen, Lichtmiete. Miete für Strobes, Atomics, Nebelmaschine, Monitor dürfte ins Gewicht fallen (Alain), Offerte fehlt. Wer zahlt, ist offen.
 - [ ] Abrechnung erstellt
 
 ## Links (Drive)
@@ -109,3 +109,5 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 
 - 2026-12-22: Nachrichten von Pablo und Riders (ZIP) von Alain erhalten. Ordner, Orga-App, Spinnplan, Kalender und Drive angelegt.
 - 2026-12-22: Technical Rider 2027 als Entwurf angelegt, Mailentwurf an Yves erstellt.
+- 2026-12-22: Nachricht an Pablo entworfen (Gewinn, fehlendes Material, Mietkosten), Alain schickt sie per Chat.
+- Lichtsteuerung laut Riders: 7777 mit eigener DMX-Karte an unseren Lampen (braucht unsere Adressen), bols/slob mit eigenem System an Atomics und RGB-Strobe. Eine Konsole nennt kein Rider.
