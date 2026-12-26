@@ -14,11 +14,14 @@ Zuletzt aktualisiert: 2026-12-26
 
 - Mails von PETZI "Deine Zahlungsdokumente wurden generiert" sind irrelevant, nicht melden (Alain, 2026-10-06).
 
-- PETZI aus der Cloud: www.petzi.ch ist seit 2026-12-26 in der Umgebung "Default" freigegeben, die öffentlichen Seiten sind lesbar. Entwürfe brauchen ein Login, das fehlt. Login ist ein normales Formular (E-Mail, Passwort) unter /de/accounts/login/. Vorgesehen: Umgebungsvariablen `PETZI_EMAIL` und `PETZI_PASSWORD`, von Alain selbst eingetragen, noch nicht vorhanden und nicht getestet. Claude in Chrome war in der Cloud-Session nicht verfügbar (2026-10-21 und 2026-12-26). Bis dahin legt Alain die Entwürfe an, Jarvis liefert die Daten in der EVENT.md.
+- PETZI aus der Cloud: Login geht seit 2026-12-26 per Playwright mit `PETZI_EMAIL` und `PETZI_PASSWORD` (Umgebungsvariablen) unter /de/accounts/login/. Zugangsdaten nie ausgeben oder ablegen.
+- Entwurf anlegen: /de/member-center/events/create/ (fortgeschritten), Status "Unveröffentlicht", Bild ist Pflicht. Danach auf /events/<ID>/edit/ nacheinander Angebot (Datum, Zeiten, Ort 498 Spinnerei), Ticket (Kontingent) und Kategorien (Preis, "Verkauf") speichern. static.petzi.ch ist gesperrt, das JavaScript lädt also nicht: Felder per DOM setzen und das Formular normal absenden.
+- Eine Endzeit kennt PETZI nicht, sie gehört in den Text. Übliche Kategorien: Normaltarif und Solitarif, Kontingent 250 (Herbst 2026).
 
 ## Offene Punkte
 
-- [ ] PETZI-Entwürfe Herzkern 06.02.2027 (10 und 15 CHF), Nemoralis 13.02.2027 , Rauschen Dayrave 20.03.2027 (Vorschlag 10, 15, 20 CHF wie 2026) und Super Jet Kinoko 11.06.2027 (30 CHF, Soli 35) (Daten in den EVENT.md).
+- [x] PETZI-Entwürfe angelegt (2026-12-26): Herzkern 66140, Nemoralis 66141, Rauschen Dayrave 66142, Super Jet Kinoko 66143.
+- [ ] Pro Entwurf: echtes Bild, Verkauf einschalten, ⚠️ veröffentlichen nach Alains Ja. Super Jet Kinoko erst, wenn Luca die Ankündigung freigibt.
 
 - [ ] Ergebnis der Vertragsprüfung (Konditionen, Auffälligkeiten) ist im Repo noch nicht erfasst.
 

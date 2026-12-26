@@ -31,7 +31,8 @@ Zuletzt aktualisiert: 2026-12-26
 
 ## Ticketing (spinnerei-ticketing)
 
-- [ ] Event in PETZI als Entwurf angelegt (Alain, von Hand: Jarvis hat keinen PETZI-Zugang)
+- [x] Event in PETZI als Entwurf angelegt (Jarvis, 2026-12-26): https://www.petzi.ch/de/member-center/events/66142/edit/ Unveröffentlicht, Verkauf aus, Kontingent 250 (Annahme wie Herbst 2026), Platzhalterbild.
+- [ ] Vor dem Veröffentlichen in PETZI: echtes Bild, Verkauf pro Kategorie einschalten, Text prüfen
 - Für den Entwurf: Rauschen Dayrave, Sa 20.03.2027, Türöffnung 14:00, Ende 00:00, Kulturspinnerei Bern. Preise wie 2026: 10, 15 oder 20 CHF.
 - [ ] Preise und Kontingent festgelegt (Vorschlag: Preise 2026 übernehmen, Kontingent offen)
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
@@ -76,3 +77,4 @@ Zuletzt aktualisiert: 2026-12-26
 - 2026-10-21: In Orga-App und Spinnplan angelegt. Zeiten aus dem Website-Event 2026 übernommen.
 - 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=875&action=edit
 - 2026-12-26: Preise 2026 aus der Abrechnung nachgetragen, PETZI-Text vorbereitet.
+- 2026-12-26: PETZI-Entwurf 66142 angelegt (unveröffentlicht, Verkauf aus).

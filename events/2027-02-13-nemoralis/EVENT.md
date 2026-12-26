@@ -29,7 +29,8 @@ Zuletzt aktualisiert: 2026-12-26
 
 ## Ticketing (spinnerei-ticketing)
 
-- [ ] Event in PETZI als Entwurf angelegt (Alain, von Hand: Jarvis hat keinen PETZI-Zugang)
+- [x] Event in PETZI als Entwurf angelegt (Jarvis, 2026-12-26): https://www.petzi.ch/de/member-center/events/66141/edit/ Unveröffentlicht, Verkauf aus, Kontingent 250 (Annahme wie Herbst 2026), Platzhalterbild.
+- [ ] Vor dem Veröffentlichen in PETZI: echtes Bild, Verkauf pro Kategorie einschalten, Text prüfen
 - Für den Entwurf: Nemoralis, Sa 13.02.2027, Türöffnung 23:00, Ende 06:00, Kulturspinnerei Bern. Preis laut Orga-App 20 CHF, Soli 25 CHF. 2026 laut Abrechnung: Vorverkauf PETZI 25 CHF (46 Tickets), Abendkasse 25 CHF (23), dazu 2x 20 und 2x 8 CHF.
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 
@@ -66,3 +67,4 @@ Zuletzt aktualisiert: 2026-12-26
 - 2026-10-21: Anfrage Merkaba als Entwurf in info@ angelegt.
 - 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=874&action=edit
 - 2026-12-26: PETZI-Text vorbereitet. Entwurf nicht angelegt: kein PETZI-Login in der Cloud-Session.
+- 2026-12-26: PETZI-Entwurf 66141 angelegt (unveröffentlicht, Verkauf aus).
