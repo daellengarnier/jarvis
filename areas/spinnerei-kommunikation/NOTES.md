@@ -30,6 +30,7 @@ Zuletzt aktualisiert: 2026-11-01
   Prompt zum Einfügen in der Claude-App: `facebook-events-prompt.md` (2026-10-12).
 - [x] Website-Texte QUM und Soirée Tropicale korrigiert (2026-10-12): Einleitung über das neue Feld "Websitetext" der Orga-App, Soirée umbenannt. Reihenfolge der Soirée-DJs folgt den Set-Zeiten, die noch offen sind (jetzt alphabetisch, Mo zuerst).
 - Facebook-Titelbilder gesammelt: Drive-Ordner "Facebook Titelbilder Herbst 2026" https://drive.google.com/drive/folders/1o8fsXO1HBjvxaN6SFtI74CC_ElNMN3sf (2026-10-12). Kinderdisco fehlt, QUM nur Print-PDF (Bilder evtl. im Flyer-ZIP), Kitchen-Foto und Fancy-Foto klein.
+- [ ] Website: Entwürfe Herzkern (876), Nemoralis (874), Rauschen Dayrave (875), Super Jet Kinoko (873) seit 2026-12-26 in WordPress. Bilder und Texte fehlen teils, Veröffentlichen nur nach Ja. Am 2026-12-26 war kein kommender Anlass öffentlich.
 - [ ] Kanäle (Social Media, Newsletter) und Zugänge sind im Repo noch nicht erfasst.
 - Website kulturspinnerei.ch: WordPress mit The Events Calendar (belegt aus Code der Orga-App). Events kommen als Entwurf aus der Orga-App, Veröffentlichen von Hand. "Website-Event aktualisieren" in der Orga-App (oder `POST /api/anlaesse/<id>/publish`) überschreibt die Beschreibung und geht bei veröffentlichten Events direkt live. Beschreibung = Websitetext des Anlasses + Promotexte der Acts.
 

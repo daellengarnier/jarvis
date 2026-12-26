@@ -1,7 +1,7 @@
 # Rauschen Dayrave, 2027-03-20
 
 Status: bestätigt  
-Zuletzt aktualisiert: 2026-10-21
+Zuletzt aktualisiert: 2026-12-26
 
 ## Eckdaten
 
@@ -63,3 +63,4 @@ Zuletzt aktualisiert: 2026-10-21
 - 2026-10-21: Ressorts per App-Fix ergänzt, Kami und Orbflux als Acts erfasst.
 - 2026-10-21: Drive-Ordner angelegt und verlinkt.
 - 2026-10-21: In Orga-App und Spinnplan angelegt. Zeiten aus dem Website-Event 2026 übernommen.
+- 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=875&action=edit

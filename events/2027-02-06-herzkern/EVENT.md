@@ -120,3 +120,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2026-12-22: Nachricht an Pablo entworfen (Gewinn, fehlendes Material, Mietkosten), Alain schickt sie per Chat.
 - Lichtsteuerung laut Riders: 7777 mit eigener DMX-Karte an unseren Lampen (braucht unsere Adressen), bols/slob mit eigenem System an Atomics und RGB-Strobe. Eine Konsole nennt kein Rider.
 - 2026-12-26: Rider Loussona Ground erhalten, in Drive abgelegt, Orga-App (Act 23) und Technik-Abgleich nachgeführt.
+- 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=876&action=edit

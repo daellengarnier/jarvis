@@ -75,7 +75,7 @@ Lose Anfragen und Ideen. Sobald ein Termin bestätigt oder eine ernsthafte Optio
   - Maya Ongaku: Label Guruguru Brain (nur Kontaktformular Bandcamp), linktr.ee/maya.ongaku.overseas, Kontakt per DM. Sehr realistisch, nächste EU-Tour vermutlich Herbst 2027. Go Kurosawa (Kikagaku Moyo, Solo-Album soft shakes 2025) führt Guruguru Brain und plant die EU-Touren von Maya Ongaku mit. Gemeinsame Anfrage Go solo und Maya Ongaku an gurugurubrain@gmail.com (laut Label-Kontaktseite und gokurosawa.com) als Entwurf angelegt 2026-10-27, Senden nach Ja. Maya Ongaku Nordamerika: Joe Price, Ground Control Touring.
 
 - Programm Feb bis Jun 2027: Arbeitsstand in `programm-2027-h1.md` (2026-10-28), Frist Mitte November.
-- Super Jet Kinoko (JP, Annibale, luca@annibale.eu): Fr 04.06. oder 11.06.2027, 2000 EUR, Alain hat am 27.10. zugesagt, Luca klärt Festival Le Mans.
+- Super Jet Kinoko (JP, Annibale, luca@annibale.eu): Fr 11.06.2027 bestätigt (2026-11-16), 2000 EUR plus Unterkunft und Catering. Details in `events/2027-06-11-super-jet-kinoko/EVENT.md`.
 
 - Acid Rooster (DE, Space-Psych, Fuzz Club, Annibale, gab@annibale.eu): Gab 2026-11-13 über Instagram-Kontakt, Fenster 10. bis 13.06. oder 17. bis 20.06.2027, Mai geht nicht. Antwort-Entwurf 2026-11-23: Sa 12.06.2027, Konditionen erfragt (Gage, Travel Party, Unterkunft). Nicht senden ohne Ja (Alain). Gmail-Thread 1a1d557e2cde3733.
 

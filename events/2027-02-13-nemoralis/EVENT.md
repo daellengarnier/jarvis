@@ -1,14 +1,14 @@
 # Nemoralis, 2027-02-13
 
 Status: bestätigt  
-Zuletzt aktualisiert: 2026-10-21
+Zuletzt aktualisiert: 2026-12-26
 
 ## Eckdaten
 
 | | |
 |---|---|
 | Datum | 2027-02-13 (Sa, Fasnachtswochenende Bern 11. bis 13.02.2027) |
-| Act | offen |
+| Act | Captain Pastek (Lyon, DJ, 900 CHF, in der Orga-App von Mike erfasst), weitere offen |
 | Gage | offen |
 | Türöffnung / Beginn / Ende | 23:00 / 23:00 / 06:00 (Alain, 2026-10-21) |
 | Bewilligung | Freinacht wegen Fasnacht (wie 2026) |
@@ -30,7 +30,7 @@ Zuletzt aktualisiert: 2026-10-21
 ## Ticketing (spinnerei-ticketing)
 
 - [ ] Event in PETZI als Entwurf angelegt (Alain, von Hand: Jarvis hat keinen PETZI-Zugang)
-- Für den Entwurf: Nemoralis, Sa 13.02.2027, Türöffnung 23:00, Ende 06:00, Kulturspinnerei Bern. Preis offen. 2026 laut Abrechnung: Vorverkauf PETZI 25 CHF (46 Tickets), Abendkasse 25 CHF (23), dazu 2x 20 und 2x 8 CHF.
+- Für den Entwurf: Nemoralis, Sa 13.02.2027, Türöffnung 23:00, Ende 06:00, Kulturspinnerei Bern. Preis laut Orga-App 20 CHF, Soli 25 CHF. 2026 laut Abrechnung: Vorverkauf PETZI 25 CHF (46 Tickets), Abendkasse 25 CHF (23), dazu 2x 20 und 2x 8 CHF.
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 
 ## Kommunikation (spinnerei-kommunikation)
@@ -56,3 +56,4 @@ Zuletzt aktualisiert: 2026-10-21
 - 2026-10-21: Drive-Ordner angelegt und verlinkt.
 - 2026-10-21: In Orga-App und Spinnplan angelegt, Muster Schichtplan 2026.
 - 2026-10-21: Anfrage Merkaba als Entwurf in info@ angelegt.
+- 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=874&action=edit
