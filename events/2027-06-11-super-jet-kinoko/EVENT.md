@@ -34,6 +34,14 @@ Zuletzt aktualisiert: 2026-12-26
 - [ ] Event in PETZI als Entwurf angelegt. Für den Entwurf: Super Jet Kinoko, Fr 11.06.2027, Türöffnung 21:00, Ende 00:30, Kulturspinnerei Bern, 30 CHF, Soli 35 CHF
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 
+### PETZI-Entwurf, eintippfertig (Text von Jarvis, ungeprüft)
+
+- Titel: Super Jet Kinoko (JP)
+- Fr 11.06.2027, Türöffnung 21:00, Beginn offen, Ende 00:30 (Annahme)
+- Preis: 30 CHF, Soli 35 CHF
+- Text: "Super Jet Kinoko aus Osaka sind zurück in der Spinnerei. New Wave Mushroom Trance: Rock, Trance und Psychedelic, live und ziemlich wild."
+- Line-up: Super Jet Kinoko (live), Support offen
+
 ## Kommunikation (spinnerei-kommunikation)
 
 - [x] Website-Entwurf (2026-12-26): https://kulturspinnerei.ch/wp-admin/post.php?post=873&action=edit
@@ -52,3 +60,4 @@ Zuletzt aktualisiert: 2026-12-26
 
 - 2026-12-26: Ordner, Website-Entwurf und Kalendereintrag angelegt, Zeiten und Promotext in der Orga-App ergänzt.
 - 2026-12-26: Preis 30 CHF, Soli 35 CHF in Orga-App und Website-Entwurf eingetragen.
+- 2026-12-26: PETZI-Text vorbereitet. Entwurf nicht angelegt: kein PETZI-Login in der Cloud-Session.

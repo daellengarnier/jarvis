@@ -33,6 +33,14 @@ Zuletzt aktualisiert: 2026-12-26
 - Für den Entwurf: Nemoralis, Sa 13.02.2027, Türöffnung 23:00, Ende 06:00, Kulturspinnerei Bern. Preis laut Orga-App 20 CHF, Soli 25 CHF. 2026 laut Abrechnung: Vorverkauf PETZI 25 CHF (46 Tickets), Abendkasse 25 CHF (23), dazu 2x 20 und 2x 8 CHF.
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 
+### PETZI-Entwurf, eintippfertig (Text von Jarvis, ungeprüft)
+
+- Titel: Nemoralis
+- Sa 13.02.2027, Türöffnung 23:00, Beginn 23:00, Ende 06:00
+- Preis: 20 CHF, Soli 25 CHF (laut Orga-App)
+- Text: "Psytrance und Progressive am Fasnachtswochenende, bis 6 Uhr früh."
+- Line-up: Captain Pastek (Lyon), weitere folgen
+
 ## Kommunikation (spinnerei-kommunikation)
 
 - [ ] Ankündigungstext
@@ -57,3 +65,4 @@ Zuletzt aktualisiert: 2026-12-26
 - 2026-10-21: In Orga-App und Spinnplan angelegt, Muster Schichtplan 2026.
 - 2026-10-21: Anfrage Merkaba als Entwurf in info@ angelegt.
 - 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=874&action=edit
+- 2026-12-26: PETZI-Text vorbereitet. Entwurf nicht angelegt: kein PETZI-Login in der Cloud-Session.

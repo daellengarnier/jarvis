@@ -1,7 +1,7 @@
 # NOTES: spinnerei-ticketing
 
 Welt: Spinnerei  
-Zuletzt aktualisiert: 2026-12-22
+Zuletzt aktualisiert: 2026-12-26
 
 ## Aktueller Stand
 
@@ -14,7 +14,7 @@ Zuletzt aktualisiert: 2026-12-22
 
 - Mails von PETZI "Deine Zahlungsdokumente wurden generiert" sind irrelevant, nicht melden (Alain, 2026-10-06).
 
-- PETZI aus der Cloud-Umgebung nicht erreichbar: petzi.ch vom Proxy gesperrt, keine Zugangsdaten, Claude in Chrome nur in der App am Computer (getestet 2026-10-21). Entwürfe legt Alain an, Jarvis liefert die Daten in der EVENT.md.
+- PETZI aus der Cloud: www.petzi.ch ist seit 2026-12-26 in der Umgebung "Default" freigegeben, die öffentlichen Seiten sind lesbar. Entwürfe brauchen ein Login, das fehlt. Claude in Chrome war in der Cloud-Session nicht verfügbar (2026-10-21 und 2026-12-26). Bis dahin legt Alain die Entwürfe an, Jarvis liefert die Daten in der EVENT.md.
 
 ## Offene Punkte
 

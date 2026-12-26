@@ -54,6 +54,14 @@ Zuletzt aktualisiert: 2026-12-26
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 - [ ] Gästeliste (bols/slob fragt danach)
 
+### PETZI-Entwurf, eintippfertig (Text von Jarvis, ungeprüft)
+
+- Titel: Herzkern
+- Sa 06.02.2027, Türöffnung 18:00, Beginn 18:00, Ende 02:30
+- Preis: offen
+- Text: "Das Kollektiv Herzkern lädt in die Spinnerei: Electronics, teils mit Vocals, von ambient bis zum harten Uptempo-Closing. Achtung: Stroboskop und starker Nebel."
+- Line-up: Valeda (live), Loussona Ground (live), 7777 の天使 (live), bols/slob (live), exjaynine, Herzkern-DJs Liz, Linda, Sime
+
 ## Kommunikation (spinnerei-kommunikation)
 
 - [ ] Flyer: laut Pablo geschickt, war nicht im ZIP. Ablage: Drive Herzkern/Promo
@@ -121,3 +129,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - Lichtsteuerung laut Riders: 7777 mit eigener DMX-Karte an unseren Lampen (braucht unsere Adressen), bols/slob mit eigenem System an Atomics und RGB-Strobe. Eine Konsole nennt kein Rider.
 - 2026-12-26: Rider Loussona Ground erhalten, in Drive abgelegt, Orga-App (Act 23) und Technik-Abgleich nachgeführt.
 - 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=876&action=edit
+- 2026-12-26: PETZI-Text vorbereitet. Entwurf nicht angelegt: kein PETZI-Login in der Cloud-Session.
