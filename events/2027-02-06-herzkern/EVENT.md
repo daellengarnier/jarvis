@@ -48,9 +48,10 @@ Zuletzt aktualisiert: 2026-12-26
 
 ## Ticketing (spinnerei-ticketing)
 
-- [ ] Preis festlegen. Wunsch Herzkern: möglichst billig, Idee 10 CHF, kein Gewinn, aber auch kein Minus für die Spinnerei. Haltung Alain (2026-12-22): Die Spinnerei soll Gewinn machen, er deckt laufende Kosten und Neuinvestitionen. Vorschlag an Pablo (Entwurf): Staffelung 10/15/20 CHF wie 2025.
+- [x] Preis: 10 und 15 CHF (Alain, 2026-12-26). Annahme: 10 normal, 15 Soli, wie bei den anderen Anlässen.
+- Vorgeschichte: Wunsch Herzkern: möglichst billig, Idee 10 CHF, kein Gewinn, aber auch kein Minus für die Spinnerei. Haltung Alain (2026-12-22): Die Spinnerei soll Gewinn machen, er deckt laufende Kosten und Neuinvestitionen. Vorschlag an Pablo (Entwurf): Staffelung 10/15/20 CHF wie 2025.
 - Rechnung mit den Zahlen von 2025: Bei 96 Eintritten à 10 CHF wären es noch rund 358 CHF Plus gewesen (statt 703), der Startstutz trägt es. Für 2027 nicht übertragbar, solange Startstutz-Betrag, Gagen, Reisen und Lichtmiete offen sind.
-- [ ] Event in PETZI als Entwurf angelegt (Alain, von Hand). Für den Entwurf: Herzkern, Sa 06.02.2027, Türöffnung 18:00, Ende 02:30, Kulturspinnerei Bern. Preis offen.
+- [ ] Event in PETZI als Entwurf angelegt (Alain, von Hand). Für den Entwurf: Herzkern, Sa 06.02.2027, Türöffnung 18:00, Ende 02:30, Kulturspinnerei Bern. 10 und 15 CHF.
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 - [ ] Gästeliste (bols/slob fragt danach)
 
@@ -58,7 +59,7 @@ Zuletzt aktualisiert: 2026-12-26
 
 - Titel: Herzkern
 - Sa 06.02.2027, Türöffnung 18:00, Beginn 18:00, Ende 02:30
-- Preis: offen
+- Preis: 10 CHF, Soli 15 CHF (Bezeichnung Soli ist Annahme)
 - Text: "Das Kollektiv Herzkern lädt in die Spinnerei: Electronics, teils mit Vocals, von ambient bis zum harten Uptempo-Closing. Achtung: Stroboskop und starker Nebel."
 - Line-up: Valeda (live), Loussona Ground (live), 7777 の天使 (live), bols/slob (live), exjaynine, Herzkern-DJs Liz, Linda, Sime
 
@@ -130,3 +131,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2026-12-26: Rider Loussona Ground erhalten, in Drive abgelegt, Orga-App (Act 23) und Technik-Abgleich nachgeführt.
 - 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=876&action=edit
 - 2026-12-26: PETZI-Text vorbereitet. Entwurf nicht angelegt: kein PETZI-Login in der Cloud-Session.
+- 2026-12-26: Preis 10 und 15 CHF festgelegt (Alain).
