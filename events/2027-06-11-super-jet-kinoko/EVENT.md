@@ -30,8 +30,8 @@ Zuletzt aktualisiert: 2026-12-26
 
 ## Ticketing (spinnerei-ticketing)
 
-- [x] Preis: 35 CHF (Alain, 2026-12-26). 2025: 25 CHF. Soli-Preis nicht festgelegt.
-- [ ] Event in PETZI als Entwurf angelegt. Für den Entwurf: Super Jet Kinoko, Fr 11.06.2027, Türöffnung 21:00, Ende 00:30, Kulturspinnerei Bern, 35 CHF
+- [x] Preis: 30 CHF, Soli 35 CHF (Alain, 2026-12-26). 2025: 25 CHF.
+- [ ] Event in PETZI als Entwurf angelegt. Für den Entwurf: Super Jet Kinoko, Fr 11.06.2027, Türöffnung 21:00, Ende 00:30, Kulturspinnerei Bern, 30 CHF, Soli 35 CHF
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 
 ## Kommunikation (spinnerei-kommunikation)
@@ -51,4 +51,4 @@ Zuletzt aktualisiert: 2026-12-26
 ## Verlauf
 
 - 2026-12-26: Ordner, Website-Entwurf und Kalendereintrag angelegt, Zeiten und Promotext in der Orga-App ergänzt.
-- 2026-12-26: Preis 35 CHF in Orga-App und Website-Entwurf eingetragen.
+- 2026-12-26: Preis 30 CHF, Soli 35 CHF in Orga-App und Website-Entwurf eingetragen.

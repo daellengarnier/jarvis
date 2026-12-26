@@ -18,7 +18,7 @@ Zuletzt aktualisiert: 2026-12-22
 
 ## Offene Punkte
 
-- [ ] PETZI-Entwürfe Herzkern 06.02.2027 (Preis offen), Nemoralis 13.02.2027 , Rauschen Dayrave 20.03.2027 und Super Jet Kinoko 11.06.2027 (35 CHF) (Daten in den EVENT.md).
+- [ ] PETZI-Entwürfe Herzkern 06.02.2027 (Preis offen), Nemoralis 13.02.2027 , Rauschen Dayrave 20.03.2027 und Super Jet Kinoko 11.06.2027 (30 CHF, Soli 35) (Daten in den EVENT.md).
 
 - [ ] Ergebnis der Vertragsprüfung (Konditionen, Auffälligkeiten) ist im Repo noch nicht erfasst.
 
