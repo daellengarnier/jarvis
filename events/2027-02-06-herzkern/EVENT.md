@@ -51,8 +51,8 @@ Zuletzt aktualisiert: 2026-12-26
 - [x] Preis: 10 und 15 CHF (Alain, 2026-12-26). Annahme: 10 normal, 15 Soli, wie bei den anderen Anlässen.
 - Vorgeschichte: Wunsch Herzkern: möglichst billig, Idee 10 CHF, kein Gewinn, aber auch kein Minus für die Spinnerei. Haltung Alain (2026-12-22): Die Spinnerei soll Gewinn machen, er deckt laufende Kosten und Neuinvestitionen. Vorschlag an Pablo (Entwurf): Staffelung 10/15/20 CHF wie 2025.
 - Rechnung mit den Zahlen von 2025: Bei 96 Eintritten à 10 CHF wären es noch rund 358 CHF Plus gewesen (statt 703), der Startstutz trägt es. Für 2027 nicht übertragbar, solange Startstutz-Betrag, Gagen, Reisen und Lichtmiete offen sind.
-- [x] Event in PETZI als Entwurf angelegt (Jarvis, 2026-12-26): https://www.petzi.ch/de/member-center/events/66140/edit/ Unveröffentlicht, Verkauf aus, Kontingent 250 (Annahme wie Herbst 2026), Platzhalterbild.
-- [ ] Vor dem Veröffentlichen in PETZI: echtes Bild, Verkauf pro Kategorie einschalten, Text prüfen
+- [x] Event in PETZI als Entwurf angelegt (Jarvis, 2026-12-26): https://www.petzi.ch/de/member-center/events/66140/edit/ Unveröffentlicht, Verkauf aus, Kontingent 250 (Annahme wie Herbst 2026), Flyer als Bild eingesetzt.
+- [ ] Vor dem Veröffentlichen in PETZI: korrigierter Flyer (Webadresse), Verkauf pro Kategorie einschalten, Text prüfen
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
 - [ ] Gästeliste (bols/slob fragt danach)
 
@@ -66,7 +66,8 @@ Zuletzt aktualisiert: 2026-12-26
 
 ## Kommunikation (spinnerei-kommunikation)
 
-- [ ] Flyer: laut Pablo geschickt, war nicht im ZIP. Ablage: Drive Herzkern/Promo
+- [x] Flyer erhalten (2026-12-26 von Alain, TIFF A4, 95 MB, Titel "Herzkern invites Soul Feeder"). Noch nicht im Drive: Ablage Herzkern/Promo
+- [ ] Flyer-Tippfehler: "www.kulturspinerei.ch" statt "www.kulturspinnerei.ch". Korrektur bei Herzkern verlangen, vor Druck.
 - [ ] Eventtext: Pablo fragt, ob es einen braucht. Ja, für Website und PETZI. Von Herzkern erbeten.
 - [ ] Hinweis auf Stroboskop und starken Nebel in Text und am Eingang
 - [ ] Website, Social Media, Haus Felsenau informieren
@@ -134,3 +135,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2026-12-26: PETZI-Text vorbereitet. Entwurf nicht angelegt: kein PETZI-Login in der Cloud-Session.
 - 2026-12-26: Preis 10 und 15 CHF festgelegt (Alain).
 - 2026-12-26: PETZI-Entwurf 66140 angelegt (unveröffentlicht, Verkauf aus).
+- 2026-12-26: Flyer verkleinert (1131x1600 JPG) in den PETZI-Entwurf gesetzt, Text um "Weitere Infos folgen." ergänzt. Von Herzkern liegt kein Promotext vor.
