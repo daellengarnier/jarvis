@@ -18,7 +18,10 @@ Zuletzt aktualisiert: 2026-12-26
 
 - Website kulturspinnerei.ch: 14:00 bis 00:00. An Haus Felsenau gemeldet (Mail 20.01.2026): Ende 00:30.
 - Websitetext 2026: "Frühlingserwachen heisst zusammen Rauschen", Daydancing, Gästin aus Zürich, Soup & Drinks an der Bar, Grundprinzipien/Awareness, Artwork by Joshi, colectivo Rauschen.
-- Nicht im Spinnplan (Spinnplan erst ab April 2026 im Einsatz), kein Drive-Ordner gefunden.
+- PETZI 2026: https://www.petzi.ch/de/events/62406-spinnerei-rauschen/
+- Eintritte 2026 laut Abrechnung: 204, zusammen 2515 CHF. Vorverkauf 93 (66 à 10, 23 à 15, 4 à 20), Abendkasse 111 (57 à 10, 41 à 15, 12 à 20, 1 à 5).
+- Abrechnung 2026: https://drive.google.com/file/d/1jAzgL928mYojbqq00IVc_4P1zzFl_Vdc/view
+- Nicht im Spinnplan (Spinnplan erst ab April 2026 im Einsatz). Drive-Ordner 2026: https://drive.google.com/drive/folders/1mL2DMszXuvlpRzx5rmQGr2XHyngWNSO3
 
 ## Booking (spinnerei-booking)
 
@@ -29,9 +32,17 @@ Zuletzt aktualisiert: 2026-12-26
 ## Ticketing (spinnerei-ticketing)
 
 - [ ] Event in PETZI als Entwurf angelegt (Alain, von Hand: Jarvis hat keinen PETZI-Zugang)
-- Für den Entwurf: Rauschen Dayrave, Sa 20.03.2027, Türöffnung 14:00, Ende 00:00, Kulturspinnerei Bern. Preis offen, Preise 2026 nicht gefunden.
-- [ ] Preise und Kontingent festgelegt
+- Für den Entwurf: Rauschen Dayrave, Sa 20.03.2027, Türöffnung 14:00, Ende 00:00, Kulturspinnerei Bern. Preise wie 2026: 10, 15 oder 20 CHF.
+- [ ] Preise und Kontingent festgelegt (Vorschlag: Preise 2026 übernehmen, Kontingent offen)
 - [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
+
+### PETZI-Entwurf, eintippfertig (Text von Jarvis nach dem Text 2026, ungeprüft)
+
+- Titel: Rauschen Dayrave
+- Sa 20.03.2027, Türöffnung 14:00, Beginn 14:00, Ende 00:00
+- Preis: 10, 15 oder 20 CHF (Stufen 2026, Bezeichnung der Stufen nicht bekannt)
+- Text: "Frühlingserwachen heisst zusammen Rauschen. Daydancing in der Spinnerei, dazu Drinks an der Bar. Du bist Teil des Festes: Wir tolerieren weder übergriffiges noch diskriminierendes Verhalten. Bei Unwohlsein oder Beobachtungen komm auf uns zu (Eingang, Bar). Rave with respect."
+- Line-up: Kami, Orbflux, weitere folgen
 
 ## Kommunikation (spinnerei-kommunikation)
 
@@ -64,3 +75,4 @@ Zuletzt aktualisiert: 2026-12-26
 - 2026-10-21: Drive-Ordner angelegt und verlinkt.
 - 2026-10-21: In Orga-App und Spinnplan angelegt. Zeiten aus dem Website-Event 2026 übernommen.
 - 2026-12-26: Website-Entwurf angelegt: https://kulturspinnerei.ch/wp-admin/post.php?post=875&action=edit
+- 2026-12-26: Preise 2026 aus der Abrechnung nachgetragen, PETZI-Text vorbereitet.
