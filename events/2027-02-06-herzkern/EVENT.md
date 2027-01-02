@@ -52,8 +52,8 @@ Zuletzt aktualisiert: 2026-12-26
 - Vorgeschichte: Wunsch Herzkern: möglichst billig, Idee 10 CHF, kein Gewinn, aber auch kein Minus für die Spinnerei. Haltung Alain (2026-12-22): Die Spinnerei soll Gewinn machen, er deckt laufende Kosten und Neuinvestitionen. Vorschlag an Pablo (Entwurf): Staffelung 10/15/20 CHF wie 2025.
 - Rechnung mit den Zahlen von 2025: Bei 96 Eintritten à 10 CHF wären es noch rund 358 CHF Plus gewesen (statt 703), der Startstutz trägt es. Für 2027 nicht übertragbar, solange Startstutz-Betrag, Gagen, Reisen und Lichtmiete offen sind.
 - [x] Event in PETZI als Entwurf angelegt (Jarvis, 2026-12-26): https://www.petzi.ch/de/member-center/events/66140/edit/ Unveröffentlicht, Verkauf aus, Kontingent 250 (Annahme wie Herbst 2026), Flyer als Bild eingesetzt.
-- [ ] Vor dem Veröffentlichen in PETZI: korrigierter Flyer (Webadresse), Verkauf pro Kategorie einschalten, Text prüfen
-- [ ] ⚠️ In PETZI veröffentlicht (nur nach Alains Ja)
+- [ ] Korrigierten Flyer (Webadresse) in PETZI einsetzen, sobald er da ist
+- [x] In PETZI veröffentlicht (nicht von Jarvis, festgestellt 2027-01-02), Verkauf läuft: https://www.petzi.ch/de/events/66140-spinnerei-herzkern-invites-soul-feeder/
 - [ ] Gästeliste (bols/slob fragt danach)
 
 ### PETZI-Entwurf, eintippfertig (Text von Jarvis, ungeprüft)
@@ -68,7 +68,7 @@ Zuletzt aktualisiert: 2026-12-26
 
 - [x] Flyer erhalten (2026-12-26 von Alain, TIFF A4, 95 MB, Titel "Herzkern invites Soul Feeder"). Noch nicht im Drive: Ablage Herzkern/Promo
 - [ ] Flyer-Tippfehler: "www.kulturspinerei.ch" statt "www.kulturspinnerei.ch". Korrektur bei Herzkern verlangen, vor Druck.
-- [ ] Eventtext: Pablo fragt, ob es einen braucht. Ja, für Website und PETZI. Von Herzkern erbeten.
+- [x] Eventtext von Herzkern erhalten (englisch, PDF von Alain, 2027-01-02), in PETZI wortgetreu eingesetzt. Auf die Website noch nicht.
 - [ ] Hinweis auf Stroboskop und starken Nebel in Text und am Eingang
 - [ ] Website, Social Media, Haus Felsenau informieren
 
@@ -139,3 +139,5 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2027-01-02: Zusammenstellung für die Technik-Person erstellt (`technik.md`), Bedarf: 1 Person Ton, 1 Person Licht. Offen bei Pablo: Läuft bei Valeda Stimme und Gitarre über die eigene Soundkarte?
 - 2027-01-02: Alain: Gitarre vorhanden, kein starker Nebel wegen Wohnbereich, unser Hazer ist ziemlich stark.
 - 2027-01-02: Alain: Hazer vermutlich Smoke Factory Tour Hazer 1500, Monitor Dell P2720DC vorhanden. Kontakt zu den Acts hat nur Pablo, alles läuft über ihn.
+- 2027-01-02: PETZI-Titel ist jetzt "Herzkern invites Soul Feeder" (nicht von Jarvis). Text von Herzkern eingesetzt.
+- Offen aus dem Eventtext: veganes Znacht zum Kaufen am Anfang (wer kocht, wer kassiert?), Bastelecke (Platz, Material), liz ist Live-Coderin statt DJ (Technikbedarf klären). Ende 02:30 und Strobo-Hinweis stehen nicht im Text.

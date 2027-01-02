@@ -21,7 +21,8 @@ Zuletzt aktualisiert: 2026-12-26
 ## Offene Punkte
 
 - [x] PETZI-Entwürfe angelegt (2026-12-26): Herzkern 66140, Nemoralis 66141, Rauschen Dayrave 66142, Super Jet Kinoko 66143.
-- [ ] Pro Entwurf: echtes Bild, Verkauf einschalten, ⚠️ veröffentlichen nach Alains Ja. Super Jet Kinoko erst, wenn Luca die Ankündigung freigibt.
+- [x] Herzkern 66140 veröffentlicht (festgestellt 2027-01-02).
+- [ ] Übrige drei Entwürfe: echtes Bild, Verkauf einschalten, ⚠️ veröffentlichen nach Alains Ja. Super Jet Kinoko erst, wenn Luca die Ankündigung freigibt.
 
 - [ ] Ergebnis der Vertragsprüfung (Konditionen, Auffälligkeiten) ist im Repo noch nicht erfasst.
 
