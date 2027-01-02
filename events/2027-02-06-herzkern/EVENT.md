@@ -136,3 +136,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2026-12-26: Preis 10 und 15 CHF festgelegt (Alain).
 - 2026-12-26: PETZI-Entwurf 66140 angelegt (unveröffentlicht, Verkauf aus).
 - 2026-12-26: Flyer verkleinert (1131x1600 JPG) in den PETZI-Entwurf gesetzt, Text um "Weitere Infos folgen." ergänzt. Von Herzkern liegt kein Promotext vor.
+- 2027-01-02: Zusammenstellung für die Technik-Person erstellt (`technik.md`), Bedarf: 1 Person Ton, 1 Person Licht. Offen bei Pablo: Läuft bei Valeda Stimme und Gitarre über die eigene Soundkarte?
