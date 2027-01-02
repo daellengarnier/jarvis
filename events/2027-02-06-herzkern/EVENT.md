@@ -140,4 +140,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2027-01-02: Alain: Gitarre vorhanden, kein starker Nebel wegen Wohnbereich, unser Hazer ist ziemlich stark.
 - 2027-01-02: Alain: Hazer vermutlich Smoke Factory Tour Hazer 1500, Monitor Dell P2720DC vorhanden. Kontakt zu den Acts hat nur Pablo, alles läuft über ihn.
 - 2027-01-02: PETZI-Titel ist jetzt "Herzkern invites Soul Feeder" (nicht von Jarvis). Text von Herzkern eingesetzt.
-- Offen aus dem Eventtext: veganes Znacht zum Kaufen am Anfang (wer kocht, wer kassiert?), Bastelecke (Platz, Material), liz ist Live-Coderin statt DJ (Technikbedarf klären). Ende 02:30 und Strobo-Hinweis stehen nicht im Text.
+- Offen aus dem Eventtext: veganes Znacht zum Kaufen am Anfang (wer kocht, wer kassiert?), Bastelecke (Platz, Material), liz ist Live-Coderin statt DJ (Technikbedarf klären). Zeiten und Strobo-Hinweis auf PETZI ergänzt (Ja von Alain, 2027-01-02).
