@@ -5,7 +5,7 @@
 ## Wen es braucht
 
 - **1 Person Ton**, die mischen kann: Nachmittag (Soundchecks) bis 00:00, danach nur noch DJs
-- **1 Person Licht**, auch für Nebel und Beamer: Nachmittag bis mind. 00:00
+- **1 Person Licht**, auch für Hazer und Beamer: Nachmittag bis mind. 00:00
 
 ## Ablauf (noch grob)
 
@@ -15,7 +15,7 @@
 | 19:00 | Linda (DJ) | nur Pegel | von uns |
 | 20:00 | Valeda (live) | offen, wird geklärt | von uns |
 | 21:00 | Loussona Ground (live, mit Film) | fertiger Stereomix, nur Pegel, 1 bis 2 Monitore | von uns: sehr gedämpft und warm |
-| 22:00 | 7777 の天使 (live) | **abmischen:** Musik stereo, Gesang stereo | steuern selbst über unsere Lampen, Raum ganz dunkel, jemand bedient den Nebel |
+| 22:00 | 7777 の天使 (live) | **abmischen:** Musik stereo, Gesang stereo | steuern selbst über unsere Lampen, Raum ganz dunkel, jemand bedient den Hazer |
 | 23:00 | bols/slob (live, mit Visuals) | **abmischen:** Musik stereo, 1 Mikrofon | steuern selbst mit eigenem System |
 | 00:00 | exjaynine (DJ) | nur Pegel | von uns |
 | 01:30 | Sime (DJ) | nur Pegel | von uns |
@@ -24,19 +24,19 @@ Die CDJs bringt Herzkern mit.
 
 ## Haben wir das? Sonst mieten oder ausleihen
 
-- 8 LED-Strobes RGBW (Wild Wash 600/648) und 4 Lichtstative: 7777
-- Nebelmaschine, mind. 1000 W: 7777
-- 2 Atomic 3000 (kein LED): bols/slob
+- 8 LED-Strobes RGBW (Wild Wash 600/648) und 4 höhenverstellbare Lichtstative dafür: 7777
+- 2 Atomic 3000 (Xenon-Stroboskop von Martin, 3000 W, kein LED): bols/slob. Strom vorher klären
 - 1 RGB-LED-Strobe (z.B. Thunderwash 600): bols/slob
 - LCD-Monitor mit DisplayPort: bols/slob
 - HDMI-Kabel von der Bühne zum Beamer: bols/slob
 - Zuspieler für Film ab USB-Stick (MP4): Loussona Ground
 - Stabiler Tisch, 160 bis 200 x 80 cm, ca. 87 cm hoch, und Hocker ohne Armlehnen: Loussona Ground
-- Gitarre mit Gurt und Ständer: Valeda
+
+Nebel: Wir haben einen Hazer (Jem Techno Haze, ohne DMX), der ist ziemlich stark. Keine zusätzliche Nebelmaschine: Im Haus wird auch gewohnt, starker Nebel geht nicht.
 
 ## Was die Acts sonst brauchen
 
-- **Valeda:** 1 Mikstativ, 2 Jack, 1 DI
+- **Valeda:** Gitarre (haben wir), Gurt und Gitarrenständer prüfen, 1 Mikstativ, 2 Jack, 1 DI
 - **Loussona Ground:** 2 XLR-Kanäle, 1 bis 2 Monitore, Beamer, Strom getrennt von den Dimmern
 - **7777:** kleiner Tisch seitlich, 4 Jack, 2 DI, 2 Mikstative, 2 Mehrfachstecker, 3 Kisten mit schwarzem Tuch, Bühnenmitte frei
 - **bols/slob:** Podest 2x1 m, SM58 (am liebsten Funk), 5 XLR à 10 m, 3 TRS, 4 Mehrfachstecker, Hazer, starker Beamer mit Leinwand
@@ -50,7 +50,8 @@ Die CDJs bringt Herzkern mit.
 
 ## Achtung
 
-- Viel Strobo und Nebel bei 7777: Brandmelder vorher klären.
+- 7777 möchte starken Nebel, das geht bei uns nicht: nur Haze, mit 7777 vorher absprechen. Brandmelder trotzdem klären.
+- Lange Strobo-Phasen bei 7777.
 - Den Beamer brauchen Loussona Ground und bols/slob: Umstecken einplanen.
 - Zwischen den Live-Acts ist noch keine Umbauzeit eingeplant.
 - Lautstärke im Griff behalten, besonders beim harten Schluss-Set.

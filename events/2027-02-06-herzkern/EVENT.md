@@ -78,10 +78,10 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 
 | Act | Verlangt | Bei uns |
 |---|---|---|
-| Valeda | Gitarre mit Gurt und Ständer | nicht im Inventar, ausleihen |
+| Valeda | Gitarre mit Gurt und Ständer | Gitarre da (Alain, 2027-01-02), Gurt und Ständer prüfen |
 | Valeda | Mikstativ, 2 Jack, 1 DI | Stativ und DI da, Jack-Kabel prüfen |
 | 7777 | 8 LED-Strobes Wild Wash 600/648 RGBW (PAR LED nur nach Absprache), 4 Stative, 3 Boxen mit schwarzem Tuch | nicht im Inventar |
-| 7777 | Nebelmaschine mind. 1000 W, dazu eine Person, die sie bedient | nicht im Inventar (nur Haze), prüfen |
+| 7777 | Nebelmaschine mind. 1000 W, dazu eine Person, die sie bedient | keine, nur Hazer Jem Techno Haze. Starker Nebel geht nicht, auch Wohnbereich (Alain, 2027-01-02). Mit 7777 absprechen |
 | 7777 | kleiner Tisch seitlich, 4 Jack, 2 DI, 2 Mikstative, 2 Mehrfachstecker, 4 stille Wasser, PA mit Subs | PA, DI und Stative da, Rest prüfen |
 | Loussona Ground | stabiler Tisch 160 bis 200 x 80 cm (ideal 87 cm hoch), Hocker ohne Armlehnen, Fläche mind. 2x1.5 m | Podeste 2x1 m da, Tisch und Hocker prüfen |
 | Loussona Ground | 2 XLR-Kanäle, 1 bis 2 Monitore, PA mit Bass (eigenes Mischpult und DI) | da |
@@ -137,3 +137,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2026-12-26: PETZI-Entwurf 66140 angelegt (unveröffentlicht, Verkauf aus).
 - 2026-12-26: Flyer verkleinert (1131x1600 JPG) in den PETZI-Entwurf gesetzt, Text um "Weitere Infos folgen." ergänzt. Von Herzkern liegt kein Promotext vor.
 - 2027-01-02: Zusammenstellung für die Technik-Person erstellt (`technik.md`), Bedarf: 1 Person Ton, 1 Person Licht. Offen bei Pablo: Läuft bei Valeda Stimme und Gitarre über die eigene Soundkarte?
+- 2027-01-02: Alain: Gitarre vorhanden, kein starker Nebel wegen Wohnbereich, unser Hazer ist ziemlich stark.
