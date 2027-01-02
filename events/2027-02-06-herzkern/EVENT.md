@@ -68,7 +68,7 @@ Zuletzt aktualisiert: 2026-12-26
 
 - [x] Flyer erhalten (2026-12-26 von Alain, TIFF A4, 95 MB, Titel "Herzkern invites Soul Feeder"). Noch nicht im Drive: Ablage Herzkern/Promo
 - [ ] Flyer-Tippfehler: "www.kulturspinerei.ch" statt "www.kulturspinnerei.ch". Korrektur bei Herzkern verlangen, vor Druck.
-- [x] Eventtext von Herzkern erhalten (englisch, PDF von Alain, 2027-01-02), in PETZI wortgetreu eingesetzt. Auf die Website noch nicht.
+- [x] Eventtext von Herzkern erhalten (englisch, PDF von Alain, 2027-01-02), in PETZI und im Website-Entwurf eingesetzt (Bild fehlt dort noch).
 - [ ] Hinweis auf Stroboskop und starken Nebel in Text und am Eingang
 - [ ] Website, Social Media, Haus Felsenau informieren
 
@@ -141,3 +141,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2027-01-02: Alain: Hazer vermutlich Smoke Factory Tour Hazer 1500, Monitor Dell P2720DC vorhanden. Kontakt zu den Acts hat nur Pablo, alles läuft über ihn.
 - 2027-01-02: PETZI-Titel ist jetzt "Herzkern invites Soul Feeder" (nicht von Jarvis). Text von Herzkern eingesetzt.
 - Offen aus dem Eventtext: veganes Znacht zum Kaufen am Anfang (wer kocht, wer kassiert?), Bastelecke (Platz, Material), liz ist Live-Coderin statt DJ (Technikbedarf klären). Zeiten und Strobo-Hinweis auf PETZI ergänzt (Ja von Alain, 2027-01-02).
+- 2027-01-02: Orga-App nachgeführt (Websitetext, Petzi-Link, Preise, 7 Todos), Website-Entwurf 876 daraus aktualisiert, weiterhin Entwurf. 2 Tickets verkauft.
