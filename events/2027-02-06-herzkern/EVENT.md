@@ -81,7 +81,7 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 | Valeda | Gitarre mit Gurt und Ständer | Gitarre da (Alain, 2027-01-02), Gurt und Ständer prüfen |
 | Valeda | Mikstativ, 2 Jack, 1 DI | Stativ und DI da, Jack-Kabel prüfen |
 | 7777 | 8 LED-Strobes Wild Wash 600/648 RGBW (PAR LED nur nach Absprache), 4 Stative, 3 Boxen mit schwarzem Tuch | nicht im Inventar |
-| 7777 | Nebelmaschine mind. 1000 W, dazu eine Person, die sie bedient | keine, nur Hazer Jem Techno Haze. Starker Nebel geht nicht, auch Wohnbereich (Alain, 2027-01-02). Mit 7777 absprechen |
+| 7777 | Nebelmaschine mind. 1000 W, dazu eine Person, die sie bedient | keine, nur Hazer. Starker Nebel geht nicht, auch Wohnbereich (Alain, 2027-01-02). Mit 7777 absprechen |
 | 7777 | kleiner Tisch seitlich, 4 Jack, 2 DI, 2 Mikstative, 2 Mehrfachstecker, 4 stille Wasser, PA mit Subs | PA, DI und Stative da, Rest prüfen |
 | Loussona Ground | stabiler Tisch 160 bis 200 x 80 cm (ideal 87 cm hoch), Hocker ohne Armlehnen, Fläche mind. 2x1.5 m | Podeste 2x1 m da, Tisch und Hocker prüfen |
 | Loussona Ground | 2 XLR-Kanäle, 1 bis 2 Monitore, PA mit Bass (eigenes Mischpult und DI) | da |
@@ -90,8 +90,8 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 | Loussona Ground | dunkler Raum, sehr gedämpftes warmes Licht oder Gegenlicht | ab unserem Pult |
 | bols/slob | 2 Atomic 3000 (kein LED), 1 RGB-LED-Strobe, an ihrem System | nicht im Inventar, Strombedarf der Atomics prüfen |
 | bols/slob | starker Beamer, Leinwand, HDMI auf der Bühne | Beamer NEC PX1005QL (2026 gekauft), Leinwand keine (Bühnenrückwand), langes HDMI prüfen |
-| bols/slob | LCD-Monitor mit DisplayPort | nicht im Inventar |
-| bols/slob | Hazer | Jem Techno Haze ohne DMX |
+| bols/slob | LCD-Monitor mit DisplayPort | da: Dell P2720DC von Alain |
+| bols/slob | Hazer | Smoke Factory Tour Hazer, 1500 W (laut Alain, Modell noch prüfen). Inventar 2021 nennt Jem Techno Haze |
 | bols/slob | Nivtec 2x1 m, SM58 (gern Funk), 5 XLR 10 m, 3 TRS, 4 Verlängerungen | Podeste 2x1 m und SM58 (Kabel) da, Rest prüfen |
 
 - [ ] ⚠️ Frist Sa 23.01.2027: Lichtrider an 7777 schicken und fehlendes Material an beide melden (beide Riders verlangen 2 Wochen).
@@ -138,3 +138,4 @@ Abgleich mit unserem Technical Rider von 2021 (https://docs.google.com/document/
 - 2026-12-26: Flyer verkleinert (1131x1600 JPG) in den PETZI-Entwurf gesetzt, Text um "Weitere Infos folgen." ergänzt. Von Herzkern liegt kein Promotext vor.
 - 2027-01-02: Zusammenstellung für die Technik-Person erstellt (`technik.md`), Bedarf: 1 Person Ton, 1 Person Licht. Offen bei Pablo: Läuft bei Valeda Stimme und Gitarre über die eigene Soundkarte?
 - 2027-01-02: Alain: Gitarre vorhanden, kein starker Nebel wegen Wohnbereich, unser Hazer ist ziemlich stark.
+- 2027-01-02: Alain: Hazer vermutlich Smoke Factory Tour Hazer 1500, Monitor Dell P2720DC vorhanden. Kontakt zu den Acts hat nur Pablo, alles läuft über ihn.

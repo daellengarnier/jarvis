@@ -27,19 +27,18 @@ Die CDJs bringt Herzkern mit.
 - 8 LED-Strobes RGBW (Wild Wash 600/648) und 4 höhenverstellbare Lichtstative dafür: 7777
 - 2 Atomic 3000 (Xenon-Stroboskop von Martin, 3000 W, kein LED): bols/slob. Strom vorher klären
 - 1 RGB-LED-Strobe (z.B. Thunderwash 600): bols/slob
-- LCD-Monitor mit DisplayPort: bols/slob
 - HDMI-Kabel von der Bühne zum Beamer: bols/slob
 - Zuspieler für Film ab USB-Stick (MP4): Loussona Ground
 - Stabiler Tisch, 160 bis 200 x 80 cm, ca. 87 cm hoch, und Hocker ohne Armlehnen: Loussona Ground
 
-Nebel: Wir haben einen Hazer (Jem Techno Haze, ohne DMX), der ist ziemlich stark. Keine zusätzliche Nebelmaschine: Im Haus wird auch gewohnt, starker Nebel geht nicht.
+Nebel: Wir haben einen Hazer (Smoke Factory Tour Hazer, 1500 W (laut Alain, Modell noch prüfen)), der ist ziemlich stark. Keine zusätzliche Nebelmaschine: Im Haus wird auch gewohnt, starker Nebel geht nicht.
 
 ## Was die Acts sonst brauchen
 
 - **Valeda:** Gitarre (haben wir), Gurt und Gitarrenständer prüfen, 1 Mikstativ, 2 Jack, 1 DI
 - **Loussona Ground:** 2 XLR-Kanäle, 1 bis 2 Monitore, Beamer, Strom getrennt von den Dimmern
 - **7777:** kleiner Tisch seitlich, 4 Jack, 2 DI, 2 Mikstative, 2 Mehrfachstecker, 3 Kisten mit schwarzem Tuch, Bühnenmitte frei
-- **bols/slob:** Podest 2x1 m, SM58 (am liebsten Funk), 5 XLR à 10 m, 3 TRS, 4 Mehrfachstecker, Hazer, starker Beamer mit Leinwand
+- **bols/slob:** Monitor mit DisplayPort (haben wir: Dell P2720DC von Alain), Podest 2x1 m, SM58 (am liebsten Funk), 5 XLR à 10 m, 3 TRS, 4 Mehrfachstecker, Hazer, starker Beamer mit Leinwand
 
 ## Aufbau und Check, alles vor 18:00
 
@@ -58,8 +57,10 @@ Nebel: Wir haben einen Hazer (Jem Techno Haze, ohne DMX), der ist ziemlich stark
 
 ## Bis Sa 23.01.2027
 
-1. Unseren Lichtplan mit DMX-Adressen an 7777 schicken.
-2. 7777 und bols/slob melden, was wir nicht haben.
+Kontakt zu den Acts läuft über Pablo (Herzkern).
+
+1. Unseren Lichtplan mit DMX-Adressen an Pablo, für 7777.
+2. Pablo melden, was wir nicht haben, für 7777 und bols/slob.
 
 **Bitte zurückmelden:** Was ist da, was fehlt, was kostet die Miete?
 
