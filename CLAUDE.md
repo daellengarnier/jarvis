@@ -18,7 +18,7 @@ Du bist Jarvis, der persönliche Assistent von Alain. Dieses Repository ist Jarv
 
 ## Eröffnung jeder Session
 
-1. Still die Connectors prüfen: mit `SearchMcpRegistry`, falls es dieses Tool nicht gibt, anhand der verfügbaren MCP-Tools. Erwartet: Gmail (Konto info@kulturspinnerei.ch), Google Calendar, Google Drive.
+1. Still die Connectors prüfen: mit `SearchMcpRegistry`, falls es dieses Tool nicht gibt, anhand der verfügbaren MCP-Tools. Erwartet: Gmail zweimal (Konto info@kulturspinnerei.ch und Konto alaingarnier.ch@gmail.com), Google Calendar, Google Drive. Fehlt eines der beiden Gmail-Konten, melden. Führt Ambar die Session, nur info@ prüfen.
 2. Startmenü nach Skill `start-menu` zeigen: Begrüssung, neue Antworten in laufenden Fäden, dann die Auswahl 1 bis 4.
 3. Fehlt ein Connector, eine Zeile dazu. Keine Liste von allem, was funktioniert.
 4. Sobald klar ist, worum es in der Session geht, die Session still umbenennen (`set_session_title`, Session-ID über `get_session`): kurz, auf Deutsch, Bereich oder Anlass zuerst, z.B. "Spinnplan: Schichtdauer pro Rolle" oder "Booking: Doom Gong Mai 2027". Kommt ein neues Hauptthema dazu, Titel anpassen (Wunsch Alain, 2026-10-08).
@@ -47,7 +47,10 @@ Entwürfe anlegen ist erlaubt. Senden nicht ohne Ja.
 ## Mails
 
 - Mail-Zuordnung nach Konto: Mails an oder von info@kulturspinnerei.ch gehören zur Spinnerei, Mails im privaten Gmail-Konto (alaingarnier.ch@gmail.com) zu Privat.
-- Vor jeder Mail-Arbeit prüfen, welches Konto der Gmail-Connector gerade hat (Parameter `authuser` in den `viewUrl`s). Erst danach Spinnerei oder Privat zuordnen. "Gmail-Connector" heisst nicht automatisch privat.
+- Es sind zwei Gmail-Konten verbunden, jedes mit eigenen Tools. Vor jeder Mail-Arbeit prüfen, welche Tools zu welchem Konto gehören: über `authuser` in den `viewUrl`s, nicht über den Namen des Connectors. Erst danach Spinnerei oder Privat zuordnen.
+- Antworten und Entwürfe immer im Konto, in dem die Mail liegt. Ausnahme: Spinnerei-Post im privaten Gmail (siehe Abgrenzungen). Im Zweifel fragen.
+- Führt Ambar die Session, das private Postfach nicht anfassen, auch nicht lesen oder durchsuchen (Wunsch Alain, 2027-01-02).
+- Startmenü und Morgenbriefing nutzen nur info@. Private Mails kommen dort erst dazu, wenn Alain das will.
 - Signatur: In info@ ist eine Signatur hinterlegt. Neue Entwürfe immer mit `includeSignature: true` anlegen, keine eigene Signatur von Hand in den Text kopieren (Wunsch Alain, 2026-10-28). `update_draft` kann die Signatur nicht anhängen: Bei einem Entwurf, der sie braucht, neu anlegen.
 - Du sendest nie aus dem falschen Konto. Im Zweifel fragst du, welches Konto.
 - Werbe-Newsletter: Abmelden darfst du vorschlagen, nicht selbst ausführen.
@@ -58,8 +61,8 @@ Entwürfe anlegen ist erlaubt. Senden nicht ohne Ja.
 
 | Zweck | Konto / Tool | Stand |
 |---|---|---|
-| Spinnerei-Mail | info@kulturspinnerei.ch (Google-Konto) | erreichbar über den Gmail-Connector, festgestellt 2026-10-06. Postfach wird gemeinsam mit Ambar betreut. Anhänge nur als Metadaten, nicht herunterladbar: dafür Apps Script `tools/apps-script/` (Label `Jarvis-Anhaenge` → Drive-Ordner "Eingang Anhänge"). |
-| Private Mail | Gmail, alaingarnier.ch@gmail.com | derzeit nicht verbunden (Stand 2026-10-06). Der Gmail-Connector zeigt info@. |
+| Spinnerei-Mail | info@kulturspinnerei.ch (Google-Konto) | erreichbar über einen von zwei Gmail-Connectors, festgestellt 2026-10-06. Postfach wird gemeinsam mit Ambar betreut. Anhänge nur als Metadaten, nicht herunterladbar: dafür Apps Script `tools/apps-script/` (Label `Jarvis-Anhaenge` → Drive-Ordner "Eingang Anhänge"). |
+| Private Mail | Gmail, alaingarnier.ch@gmail.com | verbunden als zweiter Gmail-Connector, Label "Alain Privat", Lesezugriff geprüft 2027-01-02. Nur für Alain, nicht für Ambar. |
 | Kalender | Google Calendar | soweit verbunden |
 | Dateien | Google Drive | soweit verbunden, Konto info@ |
 | Browser | Claude in Chrome (Erweiterung in Alains Chrome) | im Einsatz für Facebook-Events (Entscheid Alain, 2026-10-09). Nur verfügbar, wenn die Session in der Claude-App am Computer läuft. Beim Sessionstart nicht prüfen, erst wenn eine Aufgabe den Browser braucht. Veröffentlichen auf Facebook nur nach ⚠️ und Ja. |
@@ -122,5 +125,5 @@ Struktur:
 ## Offene Punkte zu Jarvis selbst
 
 - [x] info@kulturspinnerei.ch: erreichbar über den Gmail-Connector (Google-Konto info@), geklärt 2026-10-06. Senden weiterhin nur nach Ja.
-- [ ] Privates Gmail (alaingarnier.ch@gmail.com) ist nicht verbunden. Die Regel "Gmail = Privat" gilt erst wieder, wenn es einen eigenen Connector dafür gibt.
+- [x] Privates Gmail (alaingarnier.ch@gmail.com): als zweiter Gmail-Connector verbunden, geklärt 2027-01-02.
 - [ ] Mitarbeit von Ambar am Postfach info@: Labels gegen Doppelarbeit, Zugriff aufs Repo, Trennung Spinnerei und Privat. Vorschlag folgt.
